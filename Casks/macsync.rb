@@ -1,6 +1,6 @@
 cask "macsync" do
-  version "1.1.3"
-  sha256 "92069dc3aa9b53c319c678fde967a7257253e0ee609b92a476006df61b61ef28"
+  version "1.1.4"
+  sha256 "dcfa6f585b1f5bbdf8b4c51758b13cb9fe67afdf96bce2eed4e3c0a097023c48"
 
   url "https://github.com/onlymoein/macsync/releases/download/v#{version}/MacSync-#{version}.zip"
   name "MacSync"
